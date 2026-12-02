@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "repository": "a2ulthakur/aveniq-demo-media",
+  "source_commit": "a2623279d78f019b99f1be5e63877fceb7685c6c",
+  "note": "Paths and URLs reflect tracked repository assets, not the images generated later in ChatGPT. Verify visual/product match and dimensions before Shopify import.",
+  "assets": [
+    {
+      "path": "motion/campaigns/motion-everyday-mobile.webp",
+      "kind": "campaign",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/campaigns/motion-everyday-mobile.webp",
+      "bytes": 36112,
+      "format_hint": "mobile"
+    },
+    {
+      "path": "motion/campaigns/motion-everyday.webp",
+      "kind": "campaign",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/campaigns/motion-everyday.webp",
+      "bytes": 94858,
+      "format_hint": "desktop"
+    },
+    {
+      "path": "motion/campaigns/motion-studio-mobile.webp",
+      "kind": "campaign",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/campaigns/motion-studio-mobile.webp",
+      "bytes": 23096,
+      "format_hint": "mobile"
+    },
+    {
+      "path": "motion/campaigns/motion-studio.webp",
+      "kind": "campaign",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/campaigns/motion-studio.webp",
+      "bytes": 67148,
+      "format_hint": "desktop"
+    },
+    {
+      "path": "motion/collections/motion-accessories-campaign.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-accessories-campaign.webp",
+      "bytes": 117908,
+      "collection_group": "motion-accessories",
+      "format_hint": "campaign"
+    },
+    {
+      "path": "motion/collections/motion-accessories-portrait.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-accessories-portrait.webp",
+      "bytes": 46506,
+      "collection_group": "motion-accessories",
+      "format_hint": "portrait"
+    },
+    {
+      "path": "motion/collections/motion-accessories-square.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-accessories-square.webp",
+      "bytes": 42126,
+      "collection_group": "motion-accessories",
+      "format_hint": "square"
+    },
+    {
+      "path": "motion/collections/motion-everyday-campaign.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-everyday-campaign.webp",
+      "bytes": 76052,
+      "collection_group": "motion-everyday",
+      "format_hint": "campaign"
+    },
+    {
+      "path": "motion/collections/motion-everyday-portrait.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-everyday-portrait.webp",
+      "bytes": 31360,
+      "collection_group": "motion-everyday",
+      "format_hint": "portrait"
+    },
+    {
+      "path": "motion/collections/motion-everyday-square.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-everyday-square.webp",
+      "bytes": 30320,
+      "collection_group": "motion-everyday",
+      "format_hint": "square"
+    },
+    {
+      "path": "motion/collections/motion-recovery-campaign.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-recovery-campaign.webp",
+      "bytes": 61852,
+      "collection_group": "motion-recovery",
+      "format_hint": "campaign"
+    },
+    {
+      "path": "motion/collections/motion-recovery-portrait.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-recovery-portrait.webp",
+      "bytes": 23050,
+      "collection_group": "motion-recovery",
+      "format_hint": "portrait"
+    },
+    {
+      "path": "motion/collections/motion-recovery-square.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-recovery-square.webp",
+      "bytes": 21910,
+      "collection_group": "motion-recovery",
+      "format_hint": "square"
+    },
+    {
+      "path": "motion/collections/motion-studio-campaign.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-studio-campaign.webp",
+      "bytes": 77684,
+      "collection_group": "motion-studio",
+      "format_hint": "campaign"
+    },
+    {
+      "path": "motion/collections/motion-studio-portrait.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-studio-portrait.webp",
+      "bytes": 27718,
+      "collection_group": "motion-studio",
+      "format_hint": "portrait"
+    },
+    {
+      "path": "motion/collections/motion-studio-square.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-studio-square.webp",
+      "bytes": 28304,
+      "collection_group": "motion-studio",
+      "format_hint": "square"
+    },
+    {
+      "path": "motion/collections/motion-training-campaign.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-training-campaign.webp",
+      "bytes": 47758,
+      "collection_group": "motion-training",
+      "format_hint": "campaign"
+    },
+    {
+      "path": "motion/collections/motion-training-portrait.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-training-portrait.webp",
+      "bytes": 24926,
+      "collection_group": "motion-training",
+      "format_hint": "portrait"
+    },
+    {
+      "path": "motion/collections/motion-training-square.webp",
+      "kind": "collection",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/collections/motion-training-square.webp",
+      "bytes": 22326,
+      "collection_group": "motion-training",
+      "format_hint": "square"
+    },
+    {
+      "path": "motion/products/flow-biker-short/midnight-preview.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-biker-short/midnight-preview.webp",
+      "bytes": 9148,
+      "product_handle": "flow-biker-short",
+      "view": "preview",
+      "color": "midnight"
+    },
+    {
+      "path": "motion/products/flow-crossback-bra/coral-front.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-crossback-bra/coral-front.webp",
+      "bytes": 60820,
+      "product_handle": "flow-crossback-bra",
+      "view": "front",
+      "color": "coral"
+    },
+    {
+      "path": "motion/products/flow-flare-legging/midnight-angle.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-flare-legging/midnight-angle.webp",
+      "bytes": 29102,
+      "product_handle": "flow-flare-legging",
+      "view": "angle",
+      "color": "midnight"
+    },
+    {
+      "path": "motion/products/flow-flare-legging/midnight-front.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-flare-legging/midnight-front.webp",
+      "bytes": 31698,
+      "product_handle": "flow-flare-legging",
+      "view": "front",
+      "color": "midnight"
+    },
+    {
+      "path": "motion/products/flow-flare-legging/midnight-secondary.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-flare-legging/midnight-secondary.webp",
+      "bytes": 29566,
+      "product_handle": "flow-flare-legging",
+      "view": "secondary",
+      "color": "midnight"
+    },
+    {
+      "path": "motion/products/flow-longline-bra/oat-front.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-longline-bra/oat-front.webp",
+      "bytes": 45176,
+      "product_handle": "flow-longline-bra",
+      "view": "front",
+      "color": "oat"
+    },
+    {
+      "path": "motion/products/flow-pocket-legging/sage-front.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-pocket-legging/sage-front.webp",
+      "bytes": 22946,
+      "product_handle": "flow-pocket-legging",
+      "view": "front",
+      "color": "sage"
+    },
+    {
+      "path": "motion/products/flow-pocket-legging/sage-secondary.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-pocket-legging/sage-secondary.webp",
+      "bytes": 34948,
+      "product_handle": "flow-pocket-legging",
+      "view": "secondary",
+      "color": "sage"
+    },
+    {
+      "path": "motion/products/flow-ribbed-tank/sage-front.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-ribbed-tank/sage-front.webp",
+      "bytes": 90548,
+      "product_handle": "flow-ribbed-tank",
+      "view": "front",
+      "color": "sage"
+    },
+    {
+      "path": "motion/products/flow-sculpt-bra/lavender-preview.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-sculpt-bra/lavender-preview.webp",
+      "bytes": 15478,
+      "product_handle": "flow-sculpt-bra",
+      "view": "preview",
+      "color": "lavender"
+    },
+    {
+      "path": "motion/products/flow-sculpt-legging/lavender-angle.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-sculpt-legging/lavender-angle.webp",
+      "bytes": 33142,
+      "product_handle": "flow-sculpt-legging",
+      "view": "angle",
+      "color": "lavender"
+    },
+    {
+      "path": "motion/products/flow-sculpt-legging/lavender-front.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-sculpt-legging/lavender-front.webp",
+      "bytes": 24914,
+      "product_handle": "flow-sculpt-legging",
+      "view": "front",
+      "color": "lavender"
+    },
+    {
+      "path": "motion/products/flow-sculpt-legging/lavender-secondary.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-sculpt-legging/lavender-secondary.webp",
+      "bytes": 33170,
+      "product_handle": "flow-sculpt-legging",
+      "view": "secondary",
+      "color": "lavender"
+    },
+    {
+      "path": "motion/products/flow-studio-short/lavender-preview.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-studio-short/lavender-preview.webp",
+      "bytes": 10380,
+      "product_handle": "flow-studio-short",
+      "view": "preview",
+      "color": "lavender"
+    },
+    {
+      "path": "motion/products/flow-studio-tank/white-front.webp",
+      "kind": "product",
+      "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/a2623279d78f019b99f1be5e63877fceb7685c6c/motion/products/flow-studio-tank/white-front.webp",
+      "bytes": 24622,
+      "product_handle": "flow-studio-tank",
+      "view": "front",
+      "color": "white"
+    }
+  ]
+}
