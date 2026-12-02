@@ -287,5 +287,200 @@
       "view": "front",
       "color": "white"
     }
-  ]
+  ],
+  "incoming": {
+    "source_commit": "598a37da8cf646b1c6038069873d6ffd9a0cef49",
+    "note": "Filename-based provisional classification only; dimensions, visual content, text-safe placement and product matches unverified. Original files retained.",
+    "assets": [
+      {
+        "path": "newmedia/Athletic Women in Coordinated Fitnesswear-1.png",
+        "sha": "a29a7ab4bc736a7bcffc7ba0f2785e5950acde24",
+        "bytes": 2026607,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Athletic%20Women%20in%20Coordinated%20Fitnesswear-1.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "group_campaign"
+      },
+      {
+        "path": "newmedia/Confident Athleisure Team Portrait-2.png",
+        "sha": "7941cb5b7b3489b6dfa9fd46496e9330d7313359",
+        "bytes": 2057451,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Confident%20Athleisure%20Team%20Portrait-2.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "group_campaign"
+      },
+      {
+        "path": "newmedia/Confident Women’s Activewear Portrait-3.png",
+        "sha": "c39454e83d2022b66dfc30df4495a9631dfb300c",
+        "bytes": 2066969,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Confident%20Women%E2%80%99s%20Activewear%20Portrait-3.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "studio_lifestyle"
+      },
+      {
+        "path": "newmedia/Confident Women’s Outdoor Fitness Group.png",
+        "sha": "5b6e0b3e57dcec7a6a31517c0eec40f90956f6de",
+        "bytes": 2177166,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Confident%20Women%E2%80%99s%20Outdoor%20Fitness%20Group.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "group_campaign"
+      },
+      {
+        "path": "newmedia/Contemplative Mauve Athleisure Portrait-2.png",
+        "sha": "a69f9367cba7b2dc97a24390c241d099b984d42d",
+        "bytes": 1712778,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Contemplative%20Mauve%20Athleisure%20Portrait-2.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "studio_lifestyle"
+      },
+      {
+        "path": "newmedia/Elegant studio stretch pose-6.png",
+        "sha": "5c0fc031bf8ecd74ad3ff31f6acce717796b5f1a",
+        "bytes": 1797439,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Elegant%20studio%20stretch%20pose-6.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "activity_campaign"
+      },
+      {
+        "path": "newmedia/Empowered Friends Above the Mountains.png",
+        "sha": "03010eb783cbae547dec31239f1ef4b953759aa1",
+        "bytes": 2141402,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Empowered%20Friends%20Above%20the%20Mountains.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "group_campaign"
+      },
+      {
+        "path": "newmedia/Focused Kettlebell Training in Sunlit Gym-4.png",
+        "sha": "0517b39a534fc6f86a1a672002e4544a36198398",
+        "bytes": 1775122,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Focused%20Kettlebell%20Training%20in%20Sunlit%20Gym-4.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "activity_campaign"
+      },
+      {
+        "path": "newmedia/Lavender Activewear Studio Portrait-1.png",
+        "sha": "112c09cf953c5976055e77fd89250702bb986bbf",
+        "bytes": 1721419,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Lavender%20Activewear%20Studio%20Portrait-1.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "studio_lifestyle"
+      },
+      {
+        "path": "newmedia/Lavender Activewear Studio Portrait.png",
+        "sha": "112c09cf953c5976055e77fd89250702bb986bbf",
+        "bytes": 1721419,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Lavender%20Activewear%20Studio%20Portrait.png",
+        "duplicate": true,
+        "review_status": "visual_review_pending",
+        "suggested_category": "studio_lifestyle"
+      },
+      {
+        "path": "newmedia/Lavender Lunge in a Serene Studio-2.png",
+        "sha": "d86f81482912cca5c4319a12bee01dc652c0b4e5",
+        "bytes": 1825267,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Lavender%20Lunge%20in%20a%20Serene%20Studio-2.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "activity_campaign"
+      },
+      {
+        "path": "newmedia/Mauve Activewear Studio Portrait-1.png",
+        "sha": "c4f6e179533254935ef972fd278c130bba92442f",
+        "bytes": 1759564,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Mauve%20Activewear%20Studio%20Portrait-1.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "studio_lifestyle"
+      },
+      {
+        "path": "newmedia/Minimalist Yoga Balance Studio-1.png",
+        "sha": "afbe9992d7a3ebf9a7685d5346467cdd6e73427f",
+        "bytes": 1682791,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Minimalist%20Yoga%20Balance%20Studio-1.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "activity_campaign"
+      },
+      {
+        "path": "newmedia/Modern Mauve Fitness Portrait-2.png",
+        "sha": "e7db85771a2721584287226623a05ee9a11b8690",
+        "bytes": 1771385,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Modern%20Mauve%20Fitness%20Portrait-2.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "studio_lifestyle"
+      },
+      {
+        "path": "newmedia/Mountain Fitness Crew on the Rocks.png",
+        "sha": "ecb080aa05cf512dec8bc030eb46c01debdbf8b6",
+        "bytes": 2186733,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Mountain%20Fitness%20Crew%20on%20the%20Rocks.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "group_campaign"
+      },
+      {
+        "path": "newmedia/Sunlit Activewear Studio Duo.png",
+        "sha": "286abf68bcf101ef93552a9cbc4b018535db46a3",
+        "bytes": 1908807,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Sunlit%20Activewear%20Studio%20Duo.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "group_campaign"
+      },
+      {
+        "path": "newmedia/Sunlit Athleisure Portrait Against Concrete-3.png",
+        "sha": "133f7a6cea533f26a2bcf3c31f5f9a42cc26302a",
+        "bytes": 1797290,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Sunlit%20Athleisure%20Portrait%20Against%20Concrete-3.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "studio_lifestyle"
+      },
+      {
+        "path": "newmedia/Sunlit Pilates Reformer Practice-2.png",
+        "sha": "c88a685fc66df9e9d7c1378761ce8cc4505422de",
+        "bytes": 1754131,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Sunlit%20Pilates%20Reformer%20Practice-2.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "activity_campaign"
+      },
+      {
+        "path": "newmedia/Sunrise Mountain Run-3.png",
+        "sha": "49f0432be2011caaa1ddd27fe365feffc40c35fd",
+        "bytes": 1880536,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Sunrise%20Mountain%20Run-3.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "activity_campaign"
+      },
+      {
+        "path": "newmedia/Urban Yoga Walk in Warm Sunlight-5.png",
+        "sha": "d23d80ce5d4a8d187337bc520feef69e53861e91",
+        "bytes": 1753123,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Urban%20Yoga%20Walk%20in%20Warm%20Sunlight-5.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "activity_campaign"
+      },
+      {
+        "path": "newmedia/Warm Studio Activewear Portrait-1.png",
+        "sha": "d29209da0b9a1e04dcd33f535f51bd3d0e466eb8",
+        "bytes": 1746582,
+        "url": "https://raw.githubusercontent.com/a2ulthakur/aveniq-demo-media/598a37da8cf646b1c6038069873d6ffd9a0cef49/newmedia/Warm%20Studio%20Activewear%20Portrait-1.png",
+        "duplicate": false,
+        "review_status": "visual_review_pending",
+        "suggested_category": "studio_lifestyle"
+      }
+    ]
+  }
 }
